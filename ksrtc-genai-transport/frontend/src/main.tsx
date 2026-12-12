@@ -1,0 +1,25 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import App from "./App";
+import { AuthProvider } from "./hooks/useAuth";
+import { ToastProvider } from "./hooks/useToast";
+import { TravelDataProvider } from "./hooks/useTravelData";
+import { LanguageProvider } from "./hooks/useLanguage";
+import "./styles/index.css";
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <ToastProvider>
+        <AuthProvider>
+          <TravelDataProvider>
+            <LanguageProvider>
+              <App />
+            </LanguageProvider>
+          </TravelDataProvider>
+        </AuthProvider>
+      </ToastProvider>
+    </BrowserRouter>
+  </React.StrictMode>
+);

@@ -1,0 +1,35 @@
+service_no,name,route_code,service_type,is_demo
+DEMO-BEN-MYS-01,Bengaluru to Mysuru Ordinary (demo),R-BEN-MYS,Ordinary,true
+DEMO-BEN-MYS-02,Bengaluru to Mysuru Express (demo),R-BEN-MYS,Express,true
+DEMO-BEN-MYS-03,Bengaluru to Mysuru Rajahamsa (demo),R-BEN-MYS,Rajahamsa,true
+DEMO-BEN-MYS-04,Bengaluru to Mysuru Airavat (demo),R-BEN-MYS,Airavat,true
+DEMO-MYS-BEN-01,Mysuru to Bengaluru Ordinary (demo),R-MYS-BEN,Ordinary,true
+DEMO-MYS-BEN-02,Mysuru to Bengaluru Express (demo),R-MYS-BEN,Express,true
+DEMO-MYS-BEN-03,Mysuru to Bengaluru Rajahamsa (demo),R-MYS-BEN,Rajahamsa,true
+DEMO-MYS-BEN-04,Mysuru to Bengaluru Airavat (demo),R-MYS-BEN,Airavat,true
+DEMO-BEN-MAN-01,Bengaluru to Mangaluru Express (demo),R-BEN-MAN,Express,true
+DEMO-BEN-MAN-02,Bengaluru to Mangaluru Rajahamsa (demo),R-BEN-MAN,Rajahamsa,true
+DEMO-BEN-MAN-03,Bengaluru to Mangaluru Airavat (demo),R-BEN-MAN,Airavat,true
+DEMO-BEN-MAN-04,Bengaluru to Mangaluru Non-AC Sleeper (demo),R-BEN-MAN,Non-AC Sleeper,true
+DEMO-MAN-BEN-01,Mangaluru to Bengaluru Express (demo),R-MAN-BEN,Express,true
+DEMO-MAN-BEN-02,Mangaluru to Bengaluru Rajahamsa (demo),R-MAN-BEN,Rajahamsa,true
+DEMO-MAN-BEN-03,Mangaluru to Bengaluru Airavat (demo),R-MAN-BEN,Airavat,true
+DEMO-MAN-BEN-04,Mangaluru to Bengaluru Non-AC Sleeper (demo),R-MAN-BEN,Non-AC Sleeper,true
+DEMO-BEN-HUB-01,Bengaluru to Hubballi Express (demo),R-BEN-HUB,Express,true
+DEMO-BEN-HUB-02,Bengaluru to Hubballi Airavat (demo),R-BEN-HUB,Airavat,true
+DEMO-BEN-HUB-03,Bengaluru to Hubballi Ordinary (demo),R-BEN-HUB,Ordinary,true
+DEMO-HUB-BEN-01,Hubballi to Bengaluru Express (demo),R-HUB-BEN,Express,true
+DEMO-HUB-BEN-02,Hubballi to Bengaluru Airavat (demo),R-HUB-BEN,Airavat,true
+DEMO-HUB-BEN-03,Hubballi to Bengaluru Ordinary (demo),R-HUB-BEN,Ordinary,true
+DEMO-MYS-MAN-01,Mysuru to Mangaluru Express (demo),R-MYS-MAN,Express,true
+DEMO-MYS-MAN-02,Mysuru to Mangaluru Rajahamsa (demo),R-MYS-MAN,Rajahamsa,true
+DEMO-MAN-MYS-01,Mangaluru to Mysuru Express (demo),R-MAN-MYS,Express,true
+DEMO-MAN-MYS-02,Mangaluru to Mysuru Rajahamsa (demo),R-MAN-MYS,Rajahamsa,true
+DEMO-BEN-SHI-01,Bengaluru to Shivamogga Express (demo),R-BEN-SHI,Express,true
+DEMO-BEN-SHI-02,Bengaluru to Shivamogga Rajahamsa (demo),R-BEN-SHI,Rajahamsa,true
+DEMO-SHI-BEN-01,Shivamogga to Bengaluru Express (demo),R-SHI-BEN,Express,true
+DEMO-SHI-BEN-02,Shivamogga to Bengaluru Rajahamsa (demo),R-SHI-BEN,Rajahamsa,true
+DEMO-MAN-UDU-01,Mangaluru to Udupi Ordinary (demo),R-MAN-UDU,Ordinary,true
+DEMO-MAN-UDU-02,Mangaluru to Udupi Express (demo),R-MAN-UDU,Express,true
+DEMO-UDU-MAN-01,Udupi to Mangaluru Ordinary (demo),R-UDU-MAN,Ordinary,true
+DEMO-UDU-MAN-02,Udupi to Mangaluru Express (demo),R-UDU-MAN,Express,true

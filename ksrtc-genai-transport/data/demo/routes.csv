@@ -1,0 +1,13 @@
+code,source,destination,distance_km,is_demo
+R-BEN-MYS,Bengaluru,Mysuru,145,true
+R-MYS-BEN,Mysuru,Bengaluru,145,true
+R-BEN-MAN,Bengaluru,Mangaluru,350,true
+R-MAN-BEN,Mangaluru,Bengaluru,350,true
+R-BEN-HUB,Bengaluru,Hubballi,410,true
+R-HUB-BEN,Hubballi,Bengaluru,410,true
+R-MYS-MAN,Mysuru,Mangaluru,275,true
+R-MAN-MYS,Mangaluru,Mysuru,275,true
+R-BEN-SHI,Bengaluru,Shivamogga,280,true
+R-SHI-BEN,Shivamogga,Bengaluru,280,true
+R-MAN-UDU,Mangaluru,Udupi,58,true
+R-UDU-MAN,Udupi,Mangaluru,58,true

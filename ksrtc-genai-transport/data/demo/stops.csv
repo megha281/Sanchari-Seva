@@ -1,0 +1,36 @@
+name,code,latitude,longitude,district,is_demo
+Bengaluru,BEN,12.9716,77.5946,Bengaluru Urban,true
+Kengeri,KEN,12.9177,77.4833,Bengaluru Urban,true
+Ramanagara,RAM,12.7157,77.2806,Ramanagara,true
+Channapatna,CHA,12.6519,77.2067,Ramanagara,true
+Maddur,MAD,12.5846,77.0435,Mandya,true
+Mandya,MAN,12.5218,76.8951,Mandya,true
+Srirangapatna,SRI,12.4141,76.6944,Mandya,true
+Mysuru,MYS,12.2958,76.6394,Mysuru,true
+Nelamangala,NEL,13.0957,77.3937,Bengaluru Rural,true
+Kunigal,KUN,13.023,77.0252,Tumakuru,true
+Channarayapatna,CHA,12.904,76.389,Hassan,true
+Hassan,HAS,13.0072,76.1004,Hassan,true
+Sakleshpura,SAK,12.942,75.7841,Hassan,true
+Mangaluru,MAN,12.9141,74.856,Dakshina Kannada,true
+Tumakuru,TUM,13.3379,77.1173,Tumakuru,true
+Chitradurga,CHI,14.2251,76.398,Chitradurga,true
+Davanagere,DAV,14.4644,75.9218,Davanagere,true
+Haveri,HAV,14.7937,75.4047,Haveri,true
+Hubballi,HUB,15.3647,75.124,Dharwad,true
+Tiptur,TIP,13.259,76.479,Tumakuru,true
+Arsikere,ARS,13.314,76.259,Hassan,true
+Tarikere,TAR,13.71,75.814,Chikkamagaluru,true
+Bhadravathi,BHA,13.8484,75.705,Shivamogga,true
+Shivamogga,SHI,13.9299,75.5681,Shivamogga,true
+Hunsur,HUN,12.3037,76.29,Mysuru,true
+Kushalnagar,KUS,12.459,75.956,Kodagu,true
+Madikeri,MAD,12.4244,75.7382,Kodagu,true
+Sullia,SUL,12.557,75.39,Dakshina Kannada,true
+Puttur,PUT,12.759,75.201,Dakshina Kannada,true
+Bantwal,BAN,12.9061,75.0335,Dakshina Kannada,true
+Surathkal,SUR,13.01,74.794,Dakshina Kannada,true
+Mulki,MUL,13.09,74.789,Dakshina Kannada,true
+Padubidri,PAD,13.1368,74.7788,Udupi,true
+Kaup,KAU,13.226,74.748,Udupi,true
+Udupi,UDU,13.3409,74.7421,Udupi,true
